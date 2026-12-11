@@ -94,6 +94,7 @@ There should also be clearer standards regarding what information manufacturers 
 Finally, greater coordination between international regulatory agencies and clearer requirements regarding when aircraft should be grounded following a catastrophic failure could provide additional independent oversight.
 
 **Conclusion**
+
 One of my biggest takeaways from the Boeing 737 MAX case is that meeting engineering standards and regulations does not necessarily mean that a system is safe. While there were technical issues with the design of MCAS, many of these issues could have been identified or addressed had there been greater regulatory independence, communication between stakeholders, and consideration of public safety in decisions made by Boeing.
 I also found the distribution of knowledge and decision-making power amongst stakeholders particularly interesting. Those with the greatest influence over the design and certification of the aircraft were not necessarily those subjected to the greatest risks associated with its failure.
 As someone interested in aerospace engineering, reliability, and system safety, I find many of these concepts applicable to my own engineering experiences. Through both my work on Cornell Electric Vehicles and my experience working in aircraft reliability and system safety, I have learned the importance of considering the implications of individual design decisions and failure modes on a system as a whole.
