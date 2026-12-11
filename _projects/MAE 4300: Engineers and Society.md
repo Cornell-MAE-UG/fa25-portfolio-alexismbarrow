@@ -39,12 +39,14 @@ These differences in definitions influence how the decisions made by Boeing and 
 **Ethical Analysis**
 
 *Independence of FAA Certification*
+
 The FAA delegated certain certification responsibilities to Boeing employees. While there are benefits to this given the technical expertise of Boeing engineers, there is also a potential conflict of interest. The individuals responsible for evaluating certain aspects of the safety of the aircraft are employed by the company that has a financial interest in getting the aircraft certified.
 According to the Department of Transportation, an FAA engineer who reviewed the system safety assessment was unaware of the increased range of MCAS when recommending approval of Boeing's delegation request. There were also instances of Boeing employees reporting interference or conflicting duties associated with their roles as authorized representatives of the FAA [1].
 One of the reasons I found this issue particularly significant is that the FAA is responsible for providing oversight independent of Boeing. If there are issues with the independence of the certification process itself, there is a greater possibility that other issues with the aircraft will go unnoticed.
 Canon 1 of the ASME Code of Ethics states that engineers should prioritize the safety, health, and welfare of the public [4]. While Boeing engineers have an obligation to their employer, they also have an obligation to public safety. There should have been greater independent involvement from the FAA in the certification of safety-critical systems such as MCAS, and Boeing employees performing certification should have been able to raise concerns without fear of repercussions within the company.
 
 *Disclosure of MCAS*
+
 Boeing made the decision to portray MCAS as a modification of an existing flight control system rather than a new function, in part because emphasizing MCAS as a new function could have resulted in additional certification and pilot training requirements [1].
 Boeing also made assumptions regarding the amount of time it would take pilots to respond to unintended MCAS activation. Additionally, repeated activations of MCAS were not sufficiently accounted for in testing [2].
 There is a discrepancy between the expectations Boeing had for pilots and the information Boeing provided them with. Part of the safety analysis of the aircraft was dependent on the ability of pilots to respond to a failure of a system that they had limited knowledge of.
@@ -52,6 +54,7 @@ I also found this issue significant because of what it implies regarding enginee
 Boeing should have been required to provide pilots with information regarding the functionality of MCAS, its potential failure modes, and how to respond to these failures. The extent of additional training required should have been determined based on the technical needs of the aircraft and its pilots rather than the financial implications of implementing this training.
 
 *Continued Operation Following the First Crash*
+
 Following the first fatal crash of the Boeing 737 MAX in October 2018, the aircraft was allowed to continue flying. A second fatal crash occurred in March 2019.
 Grounding the aircraft following the first crash would have had significant financial implications for Boeing and the commercial airlines that had purchased the aircraft. However, there was now tangible evidence that a catastrophic failure could occur and that the existing safety analysis of the aircraft may have been inadequate.
 While it is impossible to eliminate all risk associated with flying, I believe the aircraft should have been temporarily grounded until the cause of the failure was sufficiently understood and corrective measures were tested. Had the aircraft been grounded following the first crash, the second crash could have been prevented.
@@ -74,15 +77,18 @@ While these constraints do not necessarily justify the decisions that were made,
 The ethical issues associated with the Boeing 737 MAX could have been addressed at an individual, organizational, and systemic level.
 
 *Individual Level*
+
 Engineers should further document concerns they have regarding the design or safety of a system, as well as any assumptions made throughout the design process. This would provide a record of what information was available at different points in development and make it more difficult for concerns to go unaddressed.
 Engineers should also have an understanding of how the individual components or subsystems they are responsible for interact with the larger system. Additionally, engineers should be made aware of what resources are available to them if they have concerns that are not being addressed by management.
 
 *Organizational Level*
+
 Boeing could implement a more independent safety review team with the ability to delay development or certification if there are unresolved safety concerns. This team should operate independently of the individuals responsible for meeting financial and production goals.
 There should also be additional protection for whistleblowers within Boeing. Engineers should not have to account for the possibility of losing their jobs when deciding whether or not to report a safety concern.
 More communication between engineering teams, management, the FAA, and pilots would also be beneficial. If changes are made to the functionality of a system, the implications of these changes on other subsystems, existing safety analyses, and training requirements should be reevaluated.
 
 *Systemic Level*
+
 There should be greater independent involvement from the FAA in the certification of safety-critical systems. While it is reasonable for Boeing engineers to be involved in certification given their technical expertise, there should be additional measures in place to account for potential conflicts of interest.
 There should also be clearer standards regarding what information manufacturers are required to disclose to pilots and airlines, as well as what additional testing is required when changes are made to existing systems. Implementing these standards across the aviation industry would help prevent companies from being financially disadvantaged for taking additional safety measures.
 Finally, greater coordination between international regulatory agencies and clearer requirements regarding when aircraft should be grounded following a catastrophic failure could provide additional independent oversight.
