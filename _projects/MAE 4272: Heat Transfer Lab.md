@@ -28,7 +28,8 @@ We tested our 3D-printed blades in a wind tunnel at four different wind speeds, 
 *Figure 2: Experimental wind tunnel setup.*
 
 
-![tsr]({{ "assets/images/tsrgraph.png" | relative_url }}){: .project-img}
+![tsr graph]({{ "assets/images/tsrgraph.png" | relative_url }}){: .project-img}
+
 
 *Figure 3: Power coefficient as a function of tip-speed ratio at four different wind speeds.*
 
